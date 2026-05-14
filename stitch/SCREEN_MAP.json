@@ -1,0 +1,32 @@
+[
+  {
+    "screenId": "81de03ff70614e77b17f0c41acf9a59b",
+    "name": "Game Board",
+    "type": "game",
+    "description": "Game Board - Play State screen"
+  },
+  {
+    "screenId": "69cb9a796d844ee1b8e7e0d30c61299a",
+    "name": "Main Menu",
+    "type": "menu",
+    "description": "Main Menu screen"
+  },
+  {
+    "screenId": "3869317898c441bcaff55e94a731881d",
+    "name": "Pause Overlay",
+    "type": "app-screen",
+    "description": "Pause Overlay screen"
+  },
+  {
+    "screenId": "7afcf71c087f4cabbe2af49337bbdb1d",
+    "name": "Game Over",
+    "type": "game",
+    "description": "Game Over Summary screen"
+  },
+  {
+    "screenId": "1dfb4ce5ee2d4b62941d7076f729d934",
+    "name": "Controls Help",
+    "type": "app-screen",
+    "description": "Controls & Rules Help screen"
+  }
+]
