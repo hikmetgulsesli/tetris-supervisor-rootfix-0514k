@@ -1,0 +1,401 @@
+[
+  {
+    "screenId": "3869317898c441bcaff55e94a731881d",
+    "screenTitle": "Pause Overlay",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "dashboard",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Telemetry",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Match",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 152
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 224
+      },
+      {
+        "type": "link",
+        "label": "System Status",
+        "href": "#",
+        "line": 225
+      },
+      {
+        "type": "link",
+        "label": "Privacy Protocol",
+        "href": "#",
+        "line": 226
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 117
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 120
+      },
+      {
+        "type": "button",
+        "label": "Resume",
+        "line": 207
+      },
+      {
+        "type": "button",
+        "label": "Restart",
+        "line": 210
+      },
+      {
+        "type": "button",
+        "label": "Main Menu",
+        "line": 213
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "dashboard",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Telemetry",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Match",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 152
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 224
+      },
+      {
+        "type": "link",
+        "label": "System Status",
+        "href": "#",
+        "line": 225
+      },
+      {
+        "type": "link",
+        "label": "Privacy Protocol",
+        "href": "#",
+        "line": 226
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 117
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 120
+      },
+      {
+        "type": "button",
+        "label": "Resume",
+        "line": 207
+      },
+      {
+        "type": "button",
+        "label": "Restart",
+        "line": 210
+      },
+      {
+        "type": "button",
+        "label": "Main Menu",
+        "line": 213
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 12,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "7afcf71c087f4cabbe2af49337bbdb1d",
+    "screenTitle": "Game Over Summary",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Play Again",
+        "line": 230
+      },
+      {
+        "type": "button",
+        "label": "Return to",
+        "line": 234
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Play Again",
+        "line": 230
+      },
+      {
+        "type": "button",
+        "label": "Return to",
+        "line": 234
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 2,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "81de03ff70614e77b17f0c41acf9a59b",
+    "screenTitle": "Game Board - Play State",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "dashboard",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Telemetry",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "Match",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "arrow_back",
+        "line": 298
+      },
+      {
+        "type": "button",
+        "label": "arrow_downward",
+        "line": 301
+      },
+      {
+        "type": "button",
+        "label": "arrow_forward",
+        "line": 304
+      },
+      {
+        "type": "button",
+        "label": "rotate_right",
+        "line": 309
+      },
+      {
+        "type": "button",
+        "label": "keyboard_double_arrow_down",
+        "line": 312
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "dashboard",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Telemetry",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "Match",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 145
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "arrow_back",
+        "line": 298
+      },
+      {
+        "type": "button",
+        "label": "arrow_downward",
+        "line": 301
+      },
+      {
+        "type": "button",
+        "label": "arrow_forward",
+        "line": 304
+      },
+      {
+        "type": "button",
+        "label": "rotate_right",
+        "line": 309
+      },
+      {
+        "type": "button",
+        "label": "keyboard_double_arrow_down",
+        "line": 312
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 11,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "69cb9a796d844ee1b8e7e0d30c61299a",
+    "screenTitle": "Main Menu",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Start Game",
+        "line": 135
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 140
+      },
+      {
+        "type": "button",
+        "label": "Controls",
+        "line": 144
+      },
+      {
+        "type": "button",
+        "label": "leaderboard",
+        "line": 148
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Start Game",
+        "line": 135
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 140
+      },
+      {
+        "type": "button",
+        "label": "Controls",
+        "line": 144
+      },
+      {
+        "type": "button",
+        "label": "leaderboard",
+        "line": 148
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 4,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "1dfb4ce5ee2d4b62941d7076f729d934",
+    "screenTitle": "Controls & Rules Help",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "RETURN TO CONSOLE",
+        "line": 264
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "RETURN TO CONSOLE",
+        "line": 264
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 1,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
